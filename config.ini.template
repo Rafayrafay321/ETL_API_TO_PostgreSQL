@@ -1,0 +1,11 @@
+[database]
+dbname = yelp_businesses
+host = localhost
+port = 5432
+user = your_username
+password = your_password
+
+[api]
+client_id = your_client_id
+key = your_api_key
+url = https://api.yelp.com/v3/businesses/search
